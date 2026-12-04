@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "userapi-mcp-agent": {
+      "type": "http",
+      "url": "http://localhost:5200/mcp"
+    }
+  }
+}
